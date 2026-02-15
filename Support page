@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support – My School App</title>
+
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #34495e;
+  margin-top: 30px;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.email {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a73e8;
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>My School App – Support</h1>
+
+<p>
+Welcome to the official support page for <strong>My School App</strong>.  
+Our application is designed to help schools manage attendance, communication, and academic activities efficiently.
+</p>
+
+<h2>Getting Help</h2>
+<p>
+If you are experiencing any issues while using the app, we recommend contacting your school administration first, as all user accounts are created and managed by your school.
+</p>
+
+<h2>Technical Support</h2>
+<p>
+For technical assistance, bug reports, or general inquiries, please contact our support team:
+</p>
+
+<p class="email">Wenstartechnologies@gmail.com</p>
+
+<h2>Important Information</h2>
+<p>
+• Accounts cannot be created directly within the app.  
+• All login credentials are issued by your school.  
+• For password resets or account access issues, please contact your school administrator.
+</p>
+
+<div class="footer">
+© 2026 My School App. All rights reserved.
+</div>
+
+</div>
+
+</body>
+</html>
